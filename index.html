@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b2943">
+<title>SSF | Consultoría empresarial</title>
+<link rel="stylesheet" href="estilos.css">
+<script defer src="portal.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+ <div class="wrap top-inner">
+  <a class="brand" href="#inicio"><span class="mark"><img src="assets/identidad.png" alt=""></span><span>SSF<small>NEGOCIOS INTERNACIONALES</small></span></a>
+  <nav aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#entregas">Entregas</a><a href="#power-bi">Power BI</a><a href="#recursos">Recursos</a></nav>
+  <span class="context">CEIPA <b>·</b> Grupo 7</span>
+ </div>
+</header>
+<main id="contenido">
+<section class="hero" id="inicio">
+ <div class="wrap hero-grid">
+  <div class="hero-copy">
+   <p class="eyebrow"><span></span> PROYECTO DE CONSULTORÍA · 2026</p>
+   <h1>Inteligencia de<br>negocios en <em>SSF.</em></h1>
+   <p class="hero-lead">En SSF, los datos de la operación quedan repartidos entre el CRM, SIGO y Excel. En esta consultoría, analizamos cómo reunirlos para dar seguimiento a las ventas, los gastos y la operación logística.</p>
+   <div class="actions"><a class="btn primary" href="#entregas">Explorar entregas <span aria-hidden="true">↓</span></a><a class="btn ghost" href="#power-bi">Explorar Power BI</a></div>
+  </div>
+  <figure class="hero-banner"><img src="assets/banner-ssf.png" alt="SSF International, con un barco sobre las olas" width="2172" height="724" fetchpriority="high"></figure>
+ </div>
+</section>
+<div class="wrap main-stack">
+ <details class="company">
+  <summary><span class="tile-icon" aria-hidden="true">▦</span><span><strong>Conoce a SSF Negocios Internacionales</strong><small>Perfil de la empresa y contexto del proyecto</small></span><span class="chevron" aria-hidden="true"></span></summary>
+  <div class="company-body"><div>
+   <p>SSF Negocios Internacionales opera en Laureles, Medellín. Se especializa en comercio exterior, logística, importaciones y exportaciones, con participación en operaciones de vehículos y motocicletas.</p>
+   <p>La empresa coordina el movimiento de mercancías desde el origen hasta el destino, trabaja con dos empresas aliadas y dispone de una bodega propia en zona franca. El informe identifica el CRM y SIGO como herramientas de apoyo a su operación en esta etapa de crecimiento.</p>
+   <a class="resource-link official-link" href="https://ssfnegociosinternacionales.com/" target="_blank" rel="noopener">Visitar el sitio oficial de SSF ↗</a>
+  </div><img src="assets/identidad.png" alt="Identidad visual de SSF Negocios Internacionales"></div>
+ </details>
+ <section id="entregas" class="section">
+  <div class="section-head"><div><p class="eyebrow">CONSULTORÍA ACADÉMICA</p><h2>Entregas del proyecto</h2><p>Consulta el diagnóstico, la propuesta y el seguimiento de la cuarta entrega.</p></div></div>
+  <div class="tabs" role="tablist" aria-label="Contenido de las entregas">
+   <button role="tab" id="tab-diagnostico" aria-controls="diagnostico" aria-selected="true">Diagnóstico</button>
+   <button role="tab" id="tab-procesos" aria-controls="procesos" aria-selected="false" tabindex="-1">Procesos</button>
+   <button role="tab" id="tab-propuesta" aria-controls="propuesta" aria-selected="false" tabindex="-1">Propuesta BI</button>
+   <button role="tab" id="tab-seguimiento" aria-controls="seguimiento" aria-selected="false" tabindex="-1">Seguimiento</button>
+   <button role="tab" id="tab-riesgos" aria-controls="riesgos" aria-selected="false" tabindex="-1">Gestión de riesgos</button>
+  </div>
+  <div class="panel" id="diagnostico" role="tabpanel" aria-labelledby="tab-diagnostico" tabindex="0">
+   <div class="panel-intro"><h3>Diagnóstico inicial de inteligencia de negocios</h3><p>El equipo evaluó las capacidades de SSF para recolectar, analizar y visualizar información. La evaluación según el modelo de Gartner ubicó a la organización en el nivel 1, «Inconsciente».</p></div>
+   <div class="metrics">
+    <article><strong>3,00</strong><span>Recolección y gestión de datos</span></article>
+    <article><strong>1,80</strong><span>Análisis y procesamiento</span></article>
+    <article><strong>1,00</strong><span>Visualización de datos</span></article>
+   </div>
+   <h4>Hallazgo principal</h4><p>SSF recopila información operativa, pero esta se encuentra dispersa entre el CRM, SIGO y archivos de Excel. El proyecto propone consolidarla y usar indicadores para apoyar decisiones y dar seguimiento a los procesos.</p>
+  </div>
+  <div class="panel" id="procesos" role="tabpanel" aria-labelledby="tab-procesos" tabindex="0" hidden>
+   <div class="panel-intro"><h3>Mapa y caracterización de procesos</h3></div>
+   <div class="process-layout public-process">
+    <div class="process-notes">
+     <h4>Lo que encontramos</h4>
+     <p>Seguimos el recorrido de la información desde que Comercial registra la solicitud en el CRM hasta que Administración revisa los documentos y Zona Franca registra los movimientos de mercancía. En ese recorrido encontramos una tarea que consume tiempo: completar las plantillas de embarque copiando datos de facturas y conversaciones.</p>
+     <p>Documentamos las tres áreas y revisamos cuánto tiempo toma cada tarea, qué costo tiene y a quién le aporta valor. Ese análisis nos ayudó a identificar qué registros conviene unificar.</p>
+    </div>
+   </div>
+  </div>
+  <div class="panel" id="propuesta" role="tabpanel" aria-labelledby="tab-propuesta" tabindex="0" hidden>
+   <div class="panel-intro"><h3>Propuesta de implementación de Power BI</h3><p>El proyecto propone integrar fuentes, diseñar tableros interactivos y fortalecer la cultura de datos. El acta plantea 15 estrategias en cinco dimensiones.</p></div>
+   <div class="strategy">
+   <p><strong>Datos y gestión de la información</strong><span>Centralizar fuentes y estandarizar el registro.</span></p>
+   <p><strong>Tecnología y herramientas</strong><span>Integrar sistemas y aprovechar Power BI.</span></p>
+   <p><strong>Procesos de análisis y reportes</strong><span>Definir criterios para preparar y revisar reportes.</span></p>
+   <p><strong>Cultura y gobernanza de datos</strong><span>Establecer responsabilidades y fortalecer las capacidades del equipo.</span></p>
+   <p><strong>Estrategia y alineación con objetivos</strong><span>Orientar indicadores y análisis hacia objetivos de negocio.</span></p>
+   </div>
+  </div>
+  <div class="panel" id="seguimiento" role="tabpanel" aria-labelledby="tab-seguimiento" tabindex="0" hidden>
+   <div class="panel-intro"><h3>Cronograma, presupuesto e indicadores</h3><p>El informe incluye actividades, una estructura de trabajo, un cronograma y fichas de seguimiento. Los indicadores tienen la línea base pendiente y sus metas y responsables están sujetos a validación con SSF.</p></div>
+   <div class="metrics"><article><strong>5</strong><span>Dimensiones del plan</span></article><article><strong>15</strong><span>Estrategias propuestas</span></article></div>
+  </div>
+  <div class="panel" id="riesgos" role="tabpanel" aria-labelledby="tab-riesgos" tabindex="0" hidden>
+   <div class="panel-intro"><h3>Gestión de riesgos</h3><p>El equipo organizó la matriz de Excel por probabilidad e impacto. El formato reúne la descripción, las causas, los efectos y las medidas de tratamiento de cada riesgo.</p></div>
+   <p>La matriz de trabajo se comparte con el equipo autorizado a través del repositorio del proyecto.</p>
+  </div>
+ </section>
+ <section class="section" id="power-bi">
+  <div class="section-head">
+   <div><p class="eyebrow">ANÁLISIS DE DATOS</p><h2>Informe de Power BI</h2><p>Conoce las cinco páginas del informe y las preguntas que aborda cada una.</p></div>
+  </div>
+  <ul class="report-list" aria-label="Páginas del informe de Power BI">
+   <li><h3>Ventas</h3><div><p>¿Qué servicios generan más ingresos y cómo han cambiado las ventas con el tiempo?</p><p class="report-filters">Filtros por área, fecha, estado de pago y satisfacción.</p></div></li>
+   <li><h3>Gastos</h3><div><p>¿En qué áreas se concentra el gasto y cuánto queda por pagar?</p><p class="report-filters">Filtros por área, fecha y estado de pago.</p></div></li>
+   <li><h3>Proveedores</h3><div><p>¿Dónde están los proveedores y cómo se comparan por volumen de compra, calificación y plazo de pago?</p><p class="report-filters">Filtros por ciudad, país, estado y categoría.</p></div></li>
+   <li><h3>Inventario</h3><div><p>¿Qué mercancía lleva más tiempo en bodega y dónde está ubicada?</p><p class="report-filters">Filtros por cliente, estado y tipo de mercancía.</p></div></li>
+   <li><h3>Personal</h3><div><p>¿Cómo se distribuyen el personal y la masa salarial entre las áreas?</p><p class="report-filters">Filtros por área y tipo de contrato.</p></div></li>
+  </ul>
+ </section>
+ <section class="section resources" id="recursos">
+  <div class="section-head"><div><p class="eyebrow">FUENTES DEL PROYECTO</p><h2>Recursos y conexiones</h2></div></div>
+  <div class="cards resource-grid">
+   <article><span class="tile-icon excel" aria-hidden="true">X</span><h3>Excel</h3><p>La matriz de trabajo se comparte desde el repositorio del equipo.</p><a class="resource-link" href="#riesgos" data-tab="riesgos">Ver metodología ↑</a></article>
+   <article><span class="tile-icon bi" aria-hidden="true">▥</span><h3>Power BI</h3><p>Consulta el alcance de las cinco páginas del informe.</p><a class="resource-link" href="#power-bi">Ver páginas del informe ↑</a><a class="resource-link" id="power-link" target="_blank" rel="noopener" hidden>Abrir informe ↗</a><span id="power-status" class="pending">Enlace en línea pendiente</span></article>
+   <article><span class="tile-icon share" aria-hidden="true">S</span><h3>SharePoint</h3><p>Acceso a la lista o biblioteca de datos del proyecto.</p><a class="resource-link" id="share-link" target="_blank" rel="noopener" hidden>Abrir en SharePoint ↗</a><span id="share-status" class="pending">Enlace pendiente</span></article>
+  </div>
+ </section>
+</div>
+</main>
+<footer><div class="wrap"><strong>SSF Negocios Internacionales</strong><span>Fundación Universitaria CEIPA · Grupo 7 · 2026</span></div></footer>
+</body>
+</html>
