@@ -65,3 +65,60 @@ dialog{border:1px solid var(--line);border-radius:16px;color:var(--ink);width:mi
 @media(max-width:650px){.delivery-list div{grid-template-columns:1fr;gap:3px}.delivery-note{padding:12px}.budget-table th,.budget-table td{padding:7px;font-size:13px}}
 
 .risk-table{min-width:2400px}.risk-table td{vertical-align:top}.risk-table td:nth-child(n+7){min-width:240px}.risk-table td:last-child{min-width:320px}
+
+/* Piloto visual de SSF */
+:root{--ink:#132f45;--muted:#455e6d;--paper:#dfe8ec;--line:#c0d0d8;--forest:#176d7b}
+body{font-family:"Inter",system-ui,sans-serif;font-size:15px;background:linear-gradient(115deg,#dce6eb,#edf0ea 75%,#e0e9ed);line-height:1.7}
+h1,h2,h3,h4,.tabs button,.brand{font-family:"Barlow Condensed","Arial Narrow",sans-serif}
+.hero h1{font-family:system-ui,sans-serif}
+.top-inner{height:80px}.brand{font-size:28px;letter-spacing:.01em}.brand small{font-family:"Inter",sans-serif;font-size:8px}
+.main-stack{padding-top:34px;padding-bottom:70px}
+.company{background:#edf3f3;border-color:#b5cad3;border-radius:4px}
+.company summary strong{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:23px;font-weight:600}
+.company-body{background:#f3f6f4}
+.section-head h2{font-size:48px;letter-spacing:-.025em;font-weight:600}
+.section-head p{max-width:730px}
+.eyebrow{letter-spacing:.19em;color:#286474}
+.tabs{gap:0;border-bottom:2px solid #173e55;margin-bottom:0;background:#cddce3}
+.tabs button{border-radius:0;font-size:20px;font-weight:600;letter-spacing:.015em;padding:13px 23px;color:#304f60;border-bottom:0}
+.tabs button:hover{background:#bbd0d9;color:#183e55}
+.tabs button[aria-selected=true]{background:#173e55;color:#f0f5f4;border-bottom:0}
+.panel{background:#f1f5f3;border:0;border-radius:0 0 5px 5px;padding:34px 38px;box-shadow:0 12px 35px #173e550b}
+.panel h3{font-size:36px;font-weight:600;letter-spacing:-.015em;margin-bottom:12px}
+.panel h4,.delivery-block h4,.delivery-note h4{font-size:24px;letter-spacing:0;font-weight:600;line-height:1.2}
+.panel-intro{max-width:850px}
+.delivery-block{margin-top:30px}
+.metrics{gap:0;border-top:1px solid #b6cad3;border-bottom:1px solid #b6cad3;margin:27px 0;background:#dfeaec}
+.metrics article{background:transparent;border:0;border-radius:0;padding:20px}
+.metrics article+article{border-left:1px solid #b6cad3}
+.metrics strong{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:43px;font-weight:600;color:#15556b;letter-spacing:-.01em;line-height:1.15}
+.metrics span{font-size:12px;max-width:235px;margin-top:6px;line-height:1.5}
+.delivery-list div{padding:15px 0;gap:26px}
+.delivery-list dt{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:22px;line-height:1.2;color:#1b5063;font-weight:600}
+.delivery-note{background:#dcebee;border-radius:0;padding:19px 22px;border-left:3px solid #368a91}
+.delivery-note p{color:#294e5d}
+.project-evidence{margin:26px 0;background:#e5edef;border:1px solid #bed1da;padding:15px}
+.project-evidence img{max-height:470px;object-fit:contain;margin:auto}
+.project-evidence figcaption{font-size:12px;color:#4c6774;border-top:1px solid #bed1da;margin-top:13px;padding-top:8px}
+.report-list{background:#eaf1f2;border-radius:4px;border-color:#b6cad3;padding:0 25px}
+.report-list h3{font-size:25px;font-weight:600}
+.report-list li{padding:18px 0}
+.report-list .report-filters{font-size:12px}
+.report-viewer{border-radius:4px;border-color:#aec5d0;box-shadow:0 9px 25px #163a4d12}
+.report-viewer-links{background:#dbe7ec}
+.resource-grid article{border-radius:4px;background:#eaf1f2;border:1px solid #b6cad3}
+.resource-grid h3{font-size:28px;font-weight:600}
+.resource-link{font-size:13px}
+.tile-icon{border-radius:3px}
+.btn{border-radius:4px}
+footer{background:#14374d;color:#d5e2e7;border-top:0}
+.pill.alto{background:#f6d9a0;color:#704400}
+.pill.moderado{background:#d5e9df;color:#285c4b}
+th{background:#d8e5eb;color:#173e55}
+.budget-table tbody th{background:transparent}
+#riesgos .snapshot{border-radius:4px;background:#153b51}
+.filters input,.filters select{border-radius:3px;background:#f9fbfa}
+.risk-table td{background:#f3f6f4}
+.risk-table tr:nth-child(even) td{background:#e6eef0}
+.evidence summary{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:22px}
+@media(max-width:650px){.top-inner{height:auto}.section-head h2{font-size:39px}.panel{padding:23px 18px}.panel h3{font-size:31px}.tabs button{font-size:19px;padding:11px 16px}.metrics article+article{border-left:0;border-top:1px solid #b6cad3}.metrics strong{font-size:37px}.delivery-list div{gap:6px}.project-evidence{padding:9px}.hero-banner{border-radius:8px}}
