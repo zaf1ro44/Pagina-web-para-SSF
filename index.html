@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#0b2943">
 <title>SSF | Consultoría empresarial</title>
 <link rel="stylesheet" href="estilos.css">
+<script defer src="assets/riesgos.js"></script>
 <script defer src="portal.js"></script>
 </head>
 <body>
@@ -48,41 +49,132 @@
    <button role="tab" id="tab-riesgos" aria-controls="riesgos" aria-selected="false" tabindex="-1">Gestión de riesgos</button>
   </div>
   <div class="panel" id="diagnostico" role="tabpanel" aria-labelledby="tab-diagnostico" tabindex="0">
-   <div class="panel-intro"><h3>Diagnóstico inicial de inteligencia de negocios</h3><p>El equipo evaluó las capacidades de SSF para recolectar, analizar y visualizar información. La evaluación según el modelo de Gartner ubicó a la organización en el nivel 1, «Inconsciente».</p></div>
+   <div class="panel-intro">
+    <h3>Diagnóstico inicial de inteligencia de negocios</h3>
+    <p>La consultoría comenzó con un pretest del equipo sobre el uso de datos y tableros. Para evaluar a SSF se aplicó después un cuestionario sobre gestión por procesos e inteligencia de negocios. Este revisó cómo se definen y supervisan los procesos, cómo se recogen y analizan los datos, y hasta qué punto se usan los resultados para decidir.</p>
+   </div>
    <div class="metrics">
     <article><strong>3,00</strong><span>Recolección y gestión de datos</span></article>
     <article><strong>1,80</strong><span>Análisis y procesamiento</span></article>
-    <article><strong>1,00</strong><span>Visualización de datos</span></article>
+    <article><strong>1,00</strong><span>Visualización y reportes</span></article>
    </div>
-   <h4>Hallazgo principal</h4><p>SSF recopila información operativa, pero esta se encuentra dispersa entre el CRM, SIGO y archivos de Excel. El proyecto propone consolidarla y usar indicadores para apoyar decisiones y dar seguimiento a los procesos.</p>
+   <div class="delivery-block">
+    <h4>Qué muestran las calificaciones</h4>
+    <p>La recolección fue el aspecto mejor evaluado. El CRM ya permite registrar clientes y asignar ejecutivos, y Excel se usa para organizar información de la operación. Sin embargo, la baja puntuación en visualización muestra que esa información se aprovecha poco en reportes y tableros. La toma de decisiones basada en BI obtuvo <strong>1,20</strong> y la cultura de BI, <strong>1,33</strong>.</p>
+    <p>El diagnóstico ubicó a SSF en el <strong>nivel 1 del modelo de Gartner («Inconsciente»)</strong>. En el contexto del estudio, esto indica que todavía faltaban un proceso formal de análisis, indicadores para seguir la operación y rutinas para usar los resultados en las decisiones.</p>
+   </div>
+   <div class="delivery-note"><h4>Ejemplo que orientó la propuesta</h4><p>Para completar las plantillas de embarque se copian datos de facturas y conversaciones. Ese caso muestra dónde conviene estandarizar los campos, acordar quién verifica la información y evaluar si se puede reducir la transcripción manual.</p></div>
   </div>
   <div class="panel" id="procesos" role="tabpanel" aria-labelledby="tab-procesos" tabindex="0" hidden>
-   <div class="panel-intro"><h3>Mapa y caracterización de procesos</h3></div>
-   <div class="process-layout public-process">
-    <div class="process-notes">
-     <h4>Lo que encontramos</h4>
-     <p>Seguimos el recorrido de la información desde que Comercial registra la solicitud en el CRM hasta que Administración revisa los documentos y Zona Franca registra los movimientos de mercancía. En ese recorrido encontramos una tarea que consume tiempo: completar las plantillas de embarque copiando datos de facturas y conversaciones.</p>
-     <p>Documentamos las tres áreas y revisamos cuánto tiempo toma cada tarea, qué costo tiene y a quién le aporta valor. Ese análisis nos ayudó a identificar qué registros conviene unificar.</p>
-    </div>
+   <div class="panel-intro">
+    <h3>Mapa y caracterización de procesos</h3>
+    <p>El equipo construyó un mapa para explicar cómo se presta el servicio y cómo intercambian información las áreas. Después documentó con flujogramas y fichas de caracterización tres áreas: Comercial, Administrativa y Zona Franca.</p>
    </div>
+   <div class="delivery-block">
+    <h4>Cómo se organiza la operación</h4>
+    <dl class="delivery-list">
+     <div><dt>Estratégicos</dt><dd>El direccionamiento define objetivos. La gestión de calidad y riesgos establece cómo revisar los procesos y proteger la operación y la mercancía.</dd></div>
+     <div><dt>Misionales</dt><dd>Comercial recoge la solicitud y negocia el servicio. Comercio exterior coordina documentación, embarque y aduana. Zona Franca gestiona las entradas, salidas y almacenamiento de mercancías.</dd></div>
+     <div><dt>De apoyo</dt><dd>Administración, talento humano y tecnología suministran los recursos y registros necesarios para operar. El trabajo identifica a SIGO como herramienta de apoyo contable.</dd></div>
+     <div><dt>De evaluación</dt><dd>Los indicadores, la auditoría y la mejora continua permiten revisar resultados como tiempos de respuesta, entregas y satisfacción del cliente.</dd></div>
+    </dl>
+   </div>
+   <div class="delivery-block">
+    <h4>Qué se documentó en las tres áreas</h4>
+    <dl class="delivery-list">
+     <div><dt>Comercial</dt><dd>Identificar al cliente, registrar la solicitud en el CRM, preparar la cotización, negociar las condiciones, formalizar el servicio y hacer seguimiento a la venta.</dd></div>
+     <div><dt>Administrativa</dt><dd>Recibir y revisar documentos, validar la información y realizar los registros y controles administrativos que respaldan la operación.</dd></div>
+     <div><dt>Zona Franca</dt><dd>Gestionar la solicitud de ingreso, revisar los documentos e inspeccionar la mercancía antes de almacenarla. Registrar los movimientos de inventario hasta el despacho.</dd></div>
+    </dl>
+    <p>Los flujogramas muestran la secuencia de tareas y los puntos de decisión. Las fichas precisan qué entra y qué sale de cada proceso, quién interviene, qué recursos necesita y con qué indicadores puede evaluarse.</p>
+   </div>
+   <div class="delivery-note"><h4>Análisis de valor agregado (AVA)</h4><p>El equipo clasificó las tareas según si aportan valor al cliente, a la organización o carecen de valor agregado. También consideró su tiempo y costo. Esa revisión ayuda a decidir qué pasos conservar, cuáles simplificar y dónde vale la pena probar una automatización.</p></div>
   </div>
   <div class="panel" id="propuesta" role="tabpanel" aria-labelledby="tab-propuesta" tabindex="0" hidden>
-   <div class="panel-intro"><h3>Propuesta de implementación de Power BI</h3><p>El proyecto propone integrar fuentes, diseñar tableros interactivos y fortalecer la cultura de datos. El acta plantea 15 estrategias en cinco dimensiones.</p></div>
-   <div class="strategy">
-   <p><strong>Datos y gestión de la información</strong><span>Centralizar fuentes y estandarizar el registro.</span></p>
-   <p><strong>Tecnología y herramientas</strong><span>Integrar sistemas y aprovechar Power BI.</span></p>
-   <p><strong>Procesos de análisis y reportes</strong><span>Definir criterios para preparar y revisar reportes.</span></p>
-   <p><strong>Cultura y gobernanza de datos</strong><span>Establecer responsabilidades y fortalecer las capacidades del equipo.</span></p>
-   <p><strong>Estrategia y alineación con objetivos</strong><span>Orientar indicadores y análisis hacia objetivos de negocio.</span></p>
+   <div class="panel-intro">
+    <h3>Propuesta de implementación de Power BI</h3>
+    <p>La propuesta busca convertir los registros de la operación en información que SSF pueda usar para tomar decisiones. El acta del proyecto organiza <strong>15 estrategias en cinco dimensiones</strong>. El trabajo comienza por definir qué se necesita medir y cómo se capturan los datos que alimentarán los indicadores.</p>
    </div>
+   <div class="delivery-block">
+    <h4>Las cinco dimensiones y su aplicación en SSF</h4>
+    <dl class="delivery-list">
+     <div><dt>Datos y gestión de la información</dt><dd>Reunir las fuentes en un repositorio común, unificar campos y formatos, y evaluar la automatización de tareas repetitivas. El caso de las plantillas de embarque permite probar si se ahorra tiempo sin perder calidad en el registro.</dd></div>
+     <div><dt>Tecnología y herramientas</dt><dd>Evaluar cómo conectar CRM, SIGO y Excel, usar Power BI para visualizar los registros y establecer controles que protejan la integridad y disponibilidad de la información.</dd></div>
+     <div><dt>Procesos de análisis y reportes</dt><dd>Definir cómo se verifica y combina la información de las áreas, preparar reportes en Power BI y acordar indicadores para revisar el desempeño de forma periódica.</dd></div>
+     <div><dt>Cultura y gobernanza de datos</dt><dd>Definir quién registra, valida, actualiza y consulta cada dato. Capacitar al equipo en interpretación y protección de la información y llevar los indicadores a las reuniones de seguimiento.</dd></div>
+     <div><dt>Estrategia y alineación con objetivos</dt><dd>Formalizar misión, visión y valores, traducirlos en objetivos medibles para cada área y revisar en los tableros cómo contribuye cada área a las metas del negocio.</dd></div>
+    </dl>
+   </div>
+   <div class="delivery-note"><h4>Del dato al indicador</h4><p>Para medir tiempos de entrega, por ejemplo, primero habría que acordar qué fechas marcan el inicio y el fin del servicio, registrar ambas de forma consistente y verificar los datos antes de construir el indicador. Ese mismo principio se aplica a costos, movimientos de mercancía y satisfacción del cliente.</p></div>
+   <p class="delivery-link">El portal incluye un <a class="resource-link" href="#power-bi">informe interactivo con datos ficticios</a> para explorar ejemplos de ventas, gastos, proveedores, inventario y personal.</p>
   </div>
   <div class="panel" id="seguimiento" role="tabpanel" aria-labelledby="tab-seguimiento" tabindex="0" hidden>
-   <div class="panel-intro"><h3>Cronograma, presupuesto e indicadores</h3><p>El informe incluye actividades, una estructura de trabajo, un cronograma y fichas de seguimiento. Los indicadores tienen la línea base pendiente y sus metas y responsables están sujetos a validación con SSF.</p></div>
-   <div class="metrics"><article><strong>5</strong><span>Dimensiones del plan</span></article><article><strong>15</strong><span>Estrategias propuestas</span></article></div>
+   <div class="panel-intro">
+    <h3>Cronograma, presupuesto e indicadores</h3>
+    <p>La cuarta entrega convierte la propuesta en un plan de trabajo. La matriz de actividades relaciona las estrategias con las tareas y los recursos. El equipo trasladó ese detalle a ProjectLibre, donde la estructura de desglose del trabajo (WBS) organiza las actividades y el diagrama de Gantt muestra su secuencia y duración.</p>
+   </div>
+   <div class="metrics">
+    <article><strong>57 días</strong><span>Duración planificada en el Gantt</span></article>
+    <article><strong>$17.150.000</strong><span>Suma de los estimados por dimensión (COP)</span></article>
+    <article><strong>15</strong><span>Indicadores propuestos</span></article>
+   </div>
+   <div class="delivery-block">
+    <h4>Cómo se distribuye el trabajo</h4>
+    <p>Cultura y gobernanza es el bloque de mayor duración, con <strong>21 días</strong> para capacitación, definición de responsabilidades y adopción de prácticas de datos. Procesos de análisis y reportes contempla <strong>12 días</strong>, y Datos y gestión de la información, <strong>10 días</strong> para recopilar, organizar y estructurar los registros.</p>
+   </div>
+   <div class="delivery-block">
+    <h4>Presupuesto por dimensión</h4>
+    <p>Estos valores corresponden al desglose estimado de la cuarta entrega. Tecnología y herramientas concentra la mayor partida, que incluye adecuaciones, licencias y pruebas.</p>
+    <div class="table-scroll budget-table" tabindex="0" role="region" aria-label="Presupuesto estimado por dimensión">
+     <table><thead><tr><th scope="col">Dimensión</th><th scope="col">Estimado (COP)</th></tr></thead>
+      <tbody>
+       <tr><th scope="row">Tecnología y herramientas</th><td>$4.230.000</td></tr>
+       <tr><th scope="row">Datos y gestión de la información</th><td>$4.080.000</td></tr>
+       <tr><th scope="row">Cultura y gobernanza de datos</th><td>$3.550.000</td></tr>
+       <tr><th scope="row">Procesos de análisis y reportes</th><td>$2.810.000</td></tr>
+       <tr><th scope="row">Estrategia y alineación con objetivos</th><td>$2.480.000</td></tr>
+      </tbody><tfoot><tr><th scope="row">Total del desglose</th><td>$17.150.000</td></tr></tfoot>
+     </table>
+    </div>
+   </div>
+   <div class="delivery-block">
+    <h4>Cómo se haría el seguimiento</h4>
+    <ol class="delivery-steps">
+     <li><strong>Fijar la línea base.</strong> Acordar en el primer mes las áreas, fuentes, equipos y reportes incluidos. Medir el punto de partida antes de evaluar cambios.</li>
+     <li><strong>Registrar cada corte.</strong> Guardar fecha, numerador, denominador, resultado, meta, evidencia y responsable. Si falta evidencia, registrar «Sin datos». Si el denominador es cero, registrar «N/A» y explicar la causa.</li>
+     <li><strong>Revisar el resultado.</strong> Comparar el indicador con su meta al vencer el plazo y documentar la acción correctiva cuando corresponda. Después del cierre, mantener el seguimiento de calidad, seguridad, tiempos y uso de datos.</li>
+    </ol>
+   </div>
+   <div class="delivery-note"><h4>Estado de la propuesta</h4><p>La línea base está pendiente. Las metas, los plazos y los responsables requieren validación con SSF. El cronograma y el presupuesto corresponden a la planeación académica del proyecto.</p></div>
   </div>
   <div class="panel" id="riesgos" role="tabpanel" aria-labelledby="tab-riesgos" tabindex="0" hidden>
-   <div class="panel-intro"><h3>Gestión de riesgos</h3><p>El equipo organizó la matriz de Excel por probabilidad e impacto. El formato reúne la descripción, las causas, los efectos y las medidas de tratamiento de cada riesgo.</p></div>
-   <p>La matriz de trabajo se comparte con el equipo autorizado a través del repositorio del proyecto.</p>
+   <div class="panel-intro">
+    <h3>Matriz de riesgos de SSF</h3>
+    <p>Esta vista reproduce los 10 registros de la hoja «Tabla» del Excel. La probabilidad indica qué tan factible es que ocurra un riesgo, el impacto refleja la gravedad asignada y la evaluación muestra la prioridad que figura en la matriz.</p>
+   </div>
+   <div class="risk-overview">
+    <section class="snapshot" aria-labelledby="snapshot-title">
+   <div class="snapshot-top"><span>MATRIZ DE RIESGOS</span><span class="mini"><i></i> Fuente Excel</span></div>
+   <h2 id="snapshot-title">Perfil de riesgos</h2>
+   <div class="distribution">
+    <div class="ring" id="ring" aria-hidden="true"><div><strong id="total-ring">10</strong><span>RIESGOS</span></div></div>
+    <ul id="risk-legend"></ul>
+   </div>
+  </section>
+    <div class="risk-findings">
+     <h4>¿Qué conviene revisar primero?</h4>
+     <p>La matriz clasifica 1 riesgo como intolerable, 7 como altos y 2 como moderados. El riesgo intolerable se refiere a cambios regulatorios. Una medida propuesta es asignar un responsable para revisar las novedades aduaneras y actualizar los procedimientos.</p>
+     <p>Entre los riesgos altos aparecen la fuga de información, los problemas de pagos y la falta de capacitación. Como siguiente paso, el equipo puede definir un responsable, una acción y una fecha de revisión para cada riesgo prioritario.</p>
+    </div>
+   </div>
+   <h4>Consulta los registros</h4>
+   <p class="risk-source-note">Busca por palabra o filtra por evaluación. Al seleccionar el factor de riesgo se muestran la descripción, las causas, los efectos y el tratamiento registrado. Las celdas vacías aparecen como «Sin dato» en la ficha.</p>
+   <div class="filters"><label>Buscar riesgos <input id="risk-search" type="search" placeholder="Ej. mercancía"></label><label>Evaluación <select id="risk-level"><option value="">Todos los niveles</option></select></label></div>
+   <p class="result-count" id="risk-count" aria-live="polite"></p>
+   <div class="table-scroll" tabindex="0" role="region" aria-label="Tabla de riesgos">
+    <table><thead><tr><th scope="col">ID</th><th scope="col">Factor de riesgo</th><th scope="col">Origen</th><th scope="col">Probabilidad</th><th scope="col">Impacto</th><th scope="col">Evaluación</th></tr></thead><tbody id="risk-body"></tbody></table>
+   </div>
+   <details class="evidence"><summary>Qué falta validar en el Excel</summary><p>El impacto combina números y texto. Además, los registros 5 y 8 tienen la misma probabilidad («Improbable») y el mismo impacto (5), pero distinta evaluación («Alto» e «Intolerable»). Por eso, esta vista muestra los niveles tal como figuran en el Excel. Conviene revisar la escala y completar los campos de tratamiento y mitigación que están vacíos.</p></details>
   </div>
  </section>
  <section class="section" id="power-bi">
@@ -104,7 +196,7 @@
  <section class="section resources" id="recursos">
   <div class="section-head"><div><p class="eyebrow">FUENTES DEL PROYECTO</p><h2>Recursos y conexiones</h2></div></div>
   <div class="cards resource-grid">
-   <article><span class="tile-icon excel" aria-hidden="true">X</span><h3>Excel</h3><p>La matriz de trabajo se comparte desde el repositorio del equipo.</p><a class="resource-link" href="#riesgos" data-tab="riesgos">Ver metodología ↑</a></article>
+   <article><span class="tile-icon excel" aria-hidden="true">X</span><h3>Excel</h3><p>Consulta los registros de la matriz de Excel y el análisis de prioridades.</p><a class="resource-link" href="#riesgos" data-tab="riesgos">Ver matriz y análisis ↑</a></article>
    <article><span class="tile-icon bi" aria-hidden="true">▥</span><h3>Power BI</h3><p>Consulta los gráficos y filtros de las cinco páginas.</p><a class="resource-link" href="#power-bi">Ver informe interactivo ↑</a></article>
    <article><span class="tile-icon share" aria-hidden="true">S</span><h3>SharePoint</h3><p>Acceso a la lista o biblioteca de datos del proyecto.</p><a class="resource-link" id="share-link" target="_blank" rel="noopener" hidden>Abrir en SharePoint ↗</a><span id="share-status" class="pending">Enlace pendiente</span></article>
   </div>
@@ -112,5 +204,8 @@
 </div>
 </main>
 <footer><div class="wrap"><strong>SSF Negocios Internacionales</strong><span>Fundación Universitaria CEIPA · Grupo 7 · 2026</span></div></footer>
+<dialog id="risk-dialog" aria-labelledby="risk-title">
+ <form method="dialog"><button class="close" aria-label="Cerrar detalles">×</button></form><h2 id="risk-title"></h2><dl id="risk-detail"></dl>
+</dialog>
 </body>
 </html>

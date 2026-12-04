@@ -39,6 +39,88 @@ window.addEventListener('hashchange', activateFromHash);
 activateFromHash();
 
 
+const risks = window.ssfRiesgos;
+const levels = [
+  { label: 'Intolerable', color: '#f59d8f' },
+  { label: 'Alto', color: '#f4ce7d' },
+  { label: 'Moderado', color: '#a7d89b' }
+];
+const search = byId('risk-search');
+const filter = byId('risk-level');
+const legend = byId('risk-legend');
+const detailFields = {
+  B: 'Agente generador', D: 'Descripción', E: 'Probabilidad',
+  F: 'Impacto', G: 'Evaluación', H: 'Causas', I: 'Efectos',
+  J: 'Detalle', K: 'Tratamiento', L: 'Estrategia de mitigación'
+};
+
+const tidy = (value) => String(value ?? '').trim();
+const normalize = (value) => tidy(value).toLocaleLowerCase('es').normalize('NFD').replace(/\p{M}/gu, '');
+const element = (tag, value) => {
+  const node = document.createElement(tag);
+  if (value !== undefined) node.textContent = value;
+  return node;
+};
+
+let angle = 0;
+const stops = [];
+for (const {label, color} of levels) {
+  const count = risks.filter((risk) => tidy(risk.G) === label).length;
+  const end = angle + (100 * count / risks.length);
+  stops.push(color + ' ' + angle + '% ' + end + '%');
+  angle = end;
+  const item = element('li');
+  const dot = element('i');
+  dot.style.backgroundColor = color;
+  dot.setAttribute('aria-hidden', 'true');
+  item.append(dot, element('span', label), element('b', count));
+  legend.append(item);
+  filter.add(new Option(label, label));
+}
+byId('total-ring').textContent = risks.length;
+byId('ring').style.background = 'conic-gradient(' + stops.join(', ') + ')';
+
+function showRisk(risk) {
+  byId('risk-title').textContent = 'Riesgo ' + risk.A + ' · ' + tidy(risk.C);
+  const details = byId('risk-detail');
+  details.replaceChildren();
+  for (const [key, label] of Object.entries(detailFields)) {
+    details.append(element('dt', label), element('dd', tidy(risk[key]) || 'Sin dato'));
+  }
+  byId('risk-dialog').showModal();
+}
+
+function renderRisks() {
+  const query = normalize(search.value);
+  const matching = risks.filter((risk) =>
+    (!filter.value || tidy(risk.G) === filter.value) &&
+    (!query || Object.values(risk).some((value) => normalize(value).includes(query)))
+  );
+  byId('risk-count').textContent = matching.length
+    ? matching.length + ' de ' + risks.length + ' registros'
+    : 'No se encontraron riesgos con estos filtros.';
+  const body = byId('risk-body');
+  body.replaceChildren();
+  for (const risk of matching) {
+    const row = element('tr');
+    const factor = element('td');
+    const button = element('button', tidy(risk.C) || 'Ver detalle');
+    button.type = 'button';
+    button.addEventListener('click', () => showRisk(risk));
+    factor.append(button);
+    const badge = element('span', tidy(risk.G) || 'Sin dato');
+    badge.className = 'pill ' + normalize(risk.G);
+    const evaluation = element('td');
+    evaluation.append(badge);
+    row.append(element('td', risk.A), factor, ...['B', 'E', 'F'].map((key) =>
+      element('td', tidy(risk[key]) || '—')), evaluation);
+    body.append(row);
+  }
+}
+search.addEventListener('input', renderRisks);
+filter.addEventListener('change', renderRisks);
+renderRisks();
+
 // Agrega las URL HTTPS de Microsoft cuando el equipo las tenga disponibles.
 const resourceLinks = {share: ''};
 
