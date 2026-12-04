@@ -150,7 +150,7 @@
   <div class="panel" id="riesgos" role="tabpanel" aria-labelledby="tab-riesgos" tabindex="0" hidden>
    <div class="panel-intro">
     <h3>Matriz de riesgos de SSF</h3>
-    <p>Esta vista reproduce los 10 registros de la hoja «Tabla» del Excel. La probabilidad indica qué tan factible es que ocurra un riesgo, el impacto refleja la gravedad asignada y la evaluación muestra la prioridad que figura en la matriz.</p>
+    <p>Esta vista reúne los 10 riesgos de la matriz actualizada compartida por el equipo. La probabilidad indica qué tan factible es que ocurra un riesgo, el impacto refleja la gravedad asignada y la evaluación muestra la prioridad que figura en la matriz.</p>
    </div>
    <div class="risk-overview">
     <section class="snapshot" aria-labelledby="snapshot-title">
@@ -163,18 +163,17 @@
   </section>
     <div class="risk-findings">
      <h4>¿Qué conviene revisar primero?</h4>
-     <p>La matriz clasifica 1 riesgo como intolerable, 7 como altos y 2 como moderados. El riesgo intolerable se refiere a cambios regulatorios. Una medida propuesta es asignar un responsable para revisar las novedades aduaneras y actualizar los procedimientos.</p>
-     <p>Entre los riesgos altos aparecen la fuga de información, los problemas de pagos y la falta de capacitación. Como siguiente paso, el equipo puede definir un responsable, una acción y una fecha de revisión para cada riesgo prioritario.</p>
+     <p>La matriz actualizada contiene <strong>6 riesgos altos (60 %) y 4 moderados (40 %)</strong>. Los riesgos altos se concentran en el tipo de cambio, el proveedor exterior, los documentos aduaneros, los retrasos logísticos, el fraude electrónico y la planeación de compras.</p><p>Todos incluyen una estrategia de mitigación. En ocho casos se propone reducir el riesgo. En los riesgos cambiario y de daño, hurto o pérdida de carga se combina la reducción con la transferencia, mediante coberturas o seguros. Cinco riesgos tienen origen interno y cinco externo.</p>
     </div>
    </div>
    <h4>Consulta los registros</h4>
-   <p class="risk-source-note">Busca por palabra o filtra por evaluación. Al seleccionar el factor de riesgo se muestran la descripción, las causas, los efectos y el tratamiento registrado. Las celdas vacías aparecen como «Sin dato» en la ficha.</p>
+   <p class="risk-source-note">Busca por cualquier campo o filtra por evaluación. Desplaza la tabla horizontalmente para consultar todas las columnas. Pulsa el factor de riesgo para abrir su ficha completa, con causas, efectos, detalle, tratamiento y estrategia de mitigación.</p>
    <div class="filters"><label>Buscar riesgos <input id="risk-search" type="search" placeholder="Ej. mercancía"></label><label>Evaluación <select id="risk-level"><option value="">Todos los niveles</option></select></label></div>
    <p class="result-count" id="risk-count" aria-live="polite"></p>
    <div class="table-scroll" tabindex="0" role="region" aria-label="Tabla de riesgos">
-    <table><thead><tr><th scope="col">ID</th><th scope="col">Factor de riesgo</th><th scope="col">Origen</th><th scope="col">Probabilidad</th><th scope="col">Impacto</th><th scope="col">Evaluación</th></tr></thead><tbody id="risk-body"></tbody></table>
+    <table class="risk-table"><thead><tr><th scope="col">ID</th><th scope="col">Factor de riesgo</th><th scope="col">Origen</th><th scope="col">Probabilidad</th><th scope="col">Impacto</th><th scope="col">Evaluación</th><th scope="col">Descripción</th><th scope="col">Causas</th><th scope="col">Efectos</th><th scope="col">Detalle</th><th scope="col">Tratamiento del riesgo</th><th scope="col">Estrategia de mitigación</th></tr></thead><tbody id="risk-body"></tbody></table>
    </div>
-   <details class="evidence"><summary>Qué falta validar en el Excel</summary><p>El impacto combina números y texto. Además, los registros 5 y 8 tienen la misma probabilidad («Improbable») y el mismo impacto (5), pero distinta evaluación («Alto» e «Intolerable»). Por eso, esta vista muestra los niveles tal como figuran en el Excel. Conviene revisar la escala y completar los campos de tratamiento y mitigación que están vacíos.</p></details>
+   <details class="evidence"><summary>Cómo llevar las estrategias a la práctica</summary><p>Las estrategias de la matriz orientan la respuesta a cada riesgo. Para darles seguimiento, el equipo puede asignar un responsable, una fecha y una evidencia de ejecución. Por ejemplo, para el riesgo documental, conservar la lista de revisión y los vistos buenos antes del embarque. Para el fraude electrónico, registrar la confirmación del cambio bancario por un segundo canal. Estas son sugerencias de seguimiento para aplicar las medidas descritas en la matriz.</p></details>
   </div>
  </section>
  <section class="section" id="power-bi">

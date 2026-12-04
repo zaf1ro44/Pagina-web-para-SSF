@@ -41,7 +41,6 @@ activateFromHash();
 
 const risks = window.ssfRiesgos;
 const levels = [
-  { label: 'Intolerable', color: '#f59d8f' },
   { label: 'Alto', color: '#f4ce7d' },
   { label: 'Moderado', color: '#a7d89b' }
 ];
@@ -113,7 +112,7 @@ function renderRisks() {
     const evaluation = element('td');
     evaluation.append(badge);
     row.append(element('td', risk.A), factor, ...['B', 'E', 'F'].map((key) =>
-      element('td', tidy(risk[key]) || '—')), evaluation);
+      element('td', tidy(risk[key]) || '—')), evaluation, ...['D', 'H', 'I', 'J', 'K', 'L'].map((key) => element('td', tidy(risk[key]))));
     body.append(row);
   }
 }

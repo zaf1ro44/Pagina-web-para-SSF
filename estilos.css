@@ -63,3 +63,5 @@ dialog{border:1px solid var(--line);border-radius:16px;color:var(--ink);width:mi
 .delivery-steps li+li{margin-top:8px}
 .delivery-steps strong{color:var(--ink)}
 @media(max-width:650px){.delivery-list div{grid-template-columns:1fr;gap:3px}.delivery-note{padding:12px}.budget-table th,.budget-table td{padding:7px;font-size:13px}}
+
+.risk-table{min-width:2400px}.risk-table td{vertical-align:top}.risk-table td:nth-child(n+7){min-width:240px}.risk-table td:last-child{min-width:320px}
