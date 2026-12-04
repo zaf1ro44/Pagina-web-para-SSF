@@ -40,7 +40,7 @@ activateFromHash();
 
 
 // Agrega las URL HTTPS de Microsoft cuando el equipo las tenga disponibles.
-const resourceLinks = {power: '', share: ''};
+const resourceLinks = {share: ''};
 
 for (const [key, value] of Object.entries(resourceLinks)) {
   if (!value.startsWith('https://')) continue;

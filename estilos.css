@@ -33,3 +33,7 @@ dialog{border:1px solid var(--line);border-radius:16px;color:var(--ink);width:mi
 @media(max-width:650px){.process-layout{grid-template-columns:1fr;gap:16px}.report-list{padding:0 15px}.report-list li{grid-template-columns:1fr;gap:4px}}
 
 .process-layout.public-process{display:block;max-width:760px}
+
+.report-viewer{margin-bottom:18px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.report-viewer iframe{display:block;width:100%;height:auto;aspect-ratio:16/10;min-height:300px;border:0;background:#edf4fa}
+.report-viewer-links{padding:10px 15px;border-top:1px solid var(--line)}
