@@ -129,3 +129,5 @@ th{background:#d8e5eb;color:#173e55}
 .flow-figure img{max-height:850px;width:auto;max-width:100%;height:auto;object-fit:contain}
 .flow-figure figcaption a{color:var(--forest);font-weight:700;text-decoration:underline}
 @media(max-width:650px){.flow-figure img{max-height:none;width:100%}}
+
+.heatmap-figure img{width:100%;height:auto;max-height:none}
