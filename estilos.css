@@ -122,3 +122,10 @@ th{background:#d8e5eb;color:#173e55}
 .risk-table tr:nth-child(even) td{background:#e6eef0}
 .evidence summary{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:22px}
 @media(max-width:650px){.top-inner{height:auto}.section-head h2{font-size:39px}.panel{padding:23px 18px}.panel h3{font-size:31px}.tabs button{font-size:19px;padding:11px 16px}.metrics article+article{border-left:0;border-top:1px solid #b6cad3}.metrics strong{font-size:37px}.delivery-list div{gap:6px}.project-evidence{padding:9px}.hero-banner{border-radius:8px}}
+
+.flow-area{margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+.flow-area>p{max-width:850px}
+.flow-area .delivery-list{max-width:850px}
+.flow-figure img{max-height:850px;width:auto;max-width:100%;height:auto;object-fit:contain}
+.flow-figure figcaption a{color:var(--forest);font-weight:700;text-decoration:underline}
+@media(max-width:650px){.flow-figure img{max-height:none;width:100%}}

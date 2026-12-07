@@ -47,6 +47,7 @@
   <div class="tabs" role="tablist" aria-label="Contenido de las entregas">
    <button role="tab" id="tab-diagnostico" aria-controls="diagnostico" aria-selected="true">Diagnóstico</button>
    <button role="tab" id="tab-procesos" aria-controls="procesos" aria-selected="false" tabindex="-1">Procesos</button>
+   <button role="tab" id="tab-flujogramas" aria-controls="flujogramas" aria-selected="false" tabindex="-1">Flujograma y caracterización</button>
    <button role="tab" id="tab-propuesta" aria-controls="propuesta" aria-selected="false" tabindex="-1">Propuesta BI</button>
    <button role="tab" id="tab-seguimiento" aria-controls="seguimiento" aria-selected="false" tabindex="-1">Seguimiento</button>
    <button role="tab" id="tab-riesgos" aria-controls="riesgos" aria-selected="false" tabindex="-1">Gestión de riesgos</button>
@@ -93,6 +94,45 @@
    </div>
 <figure class="project-evidence"><a href="assets/mapa-procesos.png" target="_blank" rel="noopener"><img src="assets/mapa-procesos.png" loading="lazy" alt="Mapa de procesos elaborado por el Grupo 7"></a><figcaption>Mapa de procesos elaborado por el Grupo 7 · Pulsa la imagen para ampliarla.</figcaption></figure>
    <div class="delivery-note"><h4>Análisis de valor agregado (AVA)</h4><p>El equipo clasificó las tareas según si aportan valor al cliente, a la organización o carecen de valor agregado. También consideró su tiempo y costo. Esa revisión ayuda a decidir qué pasos conservar, cuáles simplificar y dónde vale la pena probar una automatización.</p></div>
+  </div>
+  <div class="panel" id="flujogramas" role="tabpanel" aria-labelledby="tab-flujogramas" tabindex="0" hidden>
+   <div class="panel-intro"><h3>Flujograma y caracterización</h3><p>Los diagramas del equipo muestran la secuencia de actividades y las decisiones de cada área. La caracterización que los acompaña resume sus entradas, actividades y salidas a partir de los flujogramas. Pulsa cualquier imagen para verla completa.</p></div>
+   <section class="flow-area">
+    <h4>Zona Franca</h4><p>El proceso abarca la recepción de mercancía, la revisión de documentos y condiciones físicas, el registro de inventario y la gestión de su custodia y despacho.</p>
+    <dl class="delivery-list">
+     <div><dt>Entradas</dt><dd>Solicitud de ingreso, documentación de la mercancía y solicitud de despacho.</dd></div>
+     <div><dt>Actividades</dt><dd>Revisar la documentación, coordinar transporte, inspeccionar la mercancía, gestionar novedades, actualizar inventario y comprobar la autorización de salida.</dd></div>
+     <div><dt>Salidas</dt><dd>Mercancía registrada y bajo custodia, o salida coordinada cuando se cuenta con autorización.</dd></div>
+    </dl>
+    <figure class="project-evidence flow-figure">
+     <a href="assets/flujo-zona-franca.jpeg" target="_blank" rel="noopener" aria-label="Ampliar flujograma de Zona Franca"><img src="assets/flujo-zona-franca.jpeg" loading="lazy" alt="Flujograma de Zona Franca compartido por el equipo"></a>
+     <figcaption>Flujograma de Zona Franca · <a href="assets/flujo-zona-franca.jpeg" target="_blank" rel="noopener">Abrir imagen completa ↗</a></figcaption>
+    </figure>
+   </section>
+   <section class="flow-area">
+    <h4>Área Comercial</h4><p>El recorrido empieza con la identificación del cliente y la preparación de una cotización. La aceptación o la negociación determina si el servicio continúa hacia la formalización.</p>
+    <dl class="delivery-list">
+     <div><dt>Entradas</dt><dd>Datos del cliente, necesidades del servicio y requerimientos para la cotización.</dd></div>
+     <div><dt>Actividades</dt><dd>Registrar información en dataCRM, presentar servicios, preparar la cotización, negociar condiciones y recopilar los documentos para transferir la operación.</dd></div>
+     <div><dt>Salidas</dt><dd>Servicio confirmado e información entregada a operaciones, o cierre de la comunicación cuando no se llega a un acuerdo.</dd></div>
+    </dl>
+    <figure class="project-evidence flow-figure">
+     <a href="assets/flujo-comercial.jpeg" target="_blank" rel="noopener" aria-label="Ampliar flujograma de Área Comercial"><img src="assets/flujo-comercial.jpeg" loading="lazy" alt="Flujograma de Área Comercial compartido por el equipo"></a>
+     <figcaption>Flujograma de Área Comercial · <a href="assets/flujo-comercial.jpeg" target="_blank" rel="noopener">Abrir imagen completa ↗</a></figcaption>
+    </figure>
+   </section>
+   <section class="flow-area">
+    <h4>Área Administrativa</h4><p>El proceso organiza la revisión de soportes, el registro financiero y contable, la facturación y la gestión de pagos. Los puntos de control permiten solicitar documentos o corregir registros antes de continuar.</p>
+    <dl class="delivery-list">
+     <div><dt>Entradas</dt><dd>Facturas, soportes, comprobantes e información de las operaciones y solicitudes administrativas.</dd></div>
+     <div><dt>Actividades</dt><dd>Validar documentos y valores, registrar ingresos y gastos, gestionar cuentas por cobrar, programar pagos y mantener los archivos de soporte.</dd></div>
+     <div><dt>Salidas</dt><dd>Registros actualizados, control del flujo de caja e informes para el seguimiento financiero, administrativo y tributario.</dd></div>
+    </dl>
+    <figure class="project-evidence flow-figure">
+     <a href="assets/flujo-administrativo.jpeg" target="_blank" rel="noopener" aria-label="Ampliar flujograma de Área Administrativa"><img src="assets/flujo-administrativo.jpeg" loading="lazy" alt="Flujograma de Área Administrativa compartido por el equipo"></a>
+     <figcaption>Flujograma de Área Administrativa · <a href="assets/flujo-administrativo.jpeg" target="_blank" rel="noopener">Abrir imagen completa ↗</a></figcaption>
+    </figure>
+   </section>
   </div>
   <div class="panel" id="propuesta" role="tabpanel" aria-labelledby="tab-propuesta" tabindex="0" hidden>
    <div class="panel-intro">
