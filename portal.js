@@ -121,7 +121,7 @@ filter.addEventListener('change', renderRisks);
 renderRisks();
 
 // Agrega las URL HTTPS de Microsoft cuando el equipo las tenga disponibles.
-const resourceLinks = {share: ''};
+const resourceLinks = {share: 'https://ceipaeduco.sharepoint.com/:u:/r/sites/SSFInternacionalGRUPO7/SitePages/ITHelpdeskHome.aspx?d=w84438ade1f2f43609f99dacec9e370a5&csf=1&web=2&share=IQDeikOELx9gQ5-Z2s7J43ClAe2XB1xoNlK9PHf_Dxq5ZuI'};
 
 for (const [key, value] of Object.entries(resourceLinks)) {
   if (!value.startsWith('https://')) continue;
